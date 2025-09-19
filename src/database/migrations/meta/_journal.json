@@ -1,0 +1,13 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1758256241171,
+      "tag": "0000_volatile_blazing_skull",
+      "breakpoints": true
+    }
+  ]
+}
